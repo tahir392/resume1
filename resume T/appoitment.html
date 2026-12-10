@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Appointment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Book Appointment</h1></header>
+
+<div class="form">
+<form onsubmit="book(event)">
+<input type="text" placeholder="Patient Name" required>
+<input type="number" placeholder="Age" required>
+<input type="tel" placeholder="Phone Number" required>
+
+<select required>
+<option value="">Select Doctor</option>
+<option>Cardiologist</option>
+<option>Paediatrician</option>
+<option>General Physician</option>
+</select>
+
+<input type="date" required>
+<button type="submit">Submit</button>
+</form>
+<p id="msg"></p>
+</div>
+
+<script>
+function book(e) {
+ e.preventDefault();
+ document.getElementById("msg").innerHTML =
+ "Appointment request submitted successfully!";
+ e.target.reset();
+}
+</script>
+</body>
+</html>

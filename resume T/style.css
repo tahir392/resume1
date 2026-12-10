@@ -1,0 +1,75 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f0f8ff;
+    text-align: center;
+}
+
+header {
+    background: #087e8b;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+.hero {
+    background: #d9f3f5;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    color: #087e8b;
+    font-size: 35px;
+}
+
+.btn, button {
+    background: #087e8b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.content {
+    padding: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cards div {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #aaa;
+}
+
+.form {
+    background: white;
+    width: 300px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+footer {
+    background: #087e8b;
+    color: white;
+    padding: 15px;
+}
